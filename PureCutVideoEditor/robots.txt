@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://candemirtas.github.io/PureCutVideoEditor/sitemap.xml

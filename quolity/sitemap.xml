@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://candemirtas.github.io/quolity/</loc>
+    <lastmod>2026-11-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://candemirtas.github.io/quolity/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://candemirtas.github.io/quolity/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://candemirtas.github.io/quolity/"/>
+  </url>
+  <url>
+    <loc>https://candemirtas.github.io/quolity/tr/</loc>
+    <lastmod>2026-11-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://candemirtas.github.io/quolity/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://candemirtas.github.io/quolity/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://candemirtas.github.io/quolity/"/>
+  </url>
+  <url>
+    <loc>https://candemirtas.github.io/quolity/privacy.html</loc>
+    <lastmod>2026-11-02</lastmod>
+  </url>
+</urlset>

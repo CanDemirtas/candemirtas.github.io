@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Sitemap: https://candemirtas.github.io/sitemap.xml
+Sitemap: https://candemirtas.github.io/quolity/sitemap.xml
+Sitemap: https://candemirtas.github.io/PureCutVideoEditor/sitemap.xml
